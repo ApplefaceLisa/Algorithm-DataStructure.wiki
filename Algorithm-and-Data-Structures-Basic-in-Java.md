@@ -224,3 +224,6 @@ Dynamic programming can be used in both top-down and bottom-up manner.
 - [Java List Collection Tutorial and Examples](http://www.codejava.net/java-core/collections/java-list-collection-tutorial-and-examples)
 
 - [Java Queue Collection Tutorial and Examples](http://www.codejava.net/java-core/collections/java-queue-collection-tutorial-and-examples)
+
+8. GeekforGeeks
+- [data structures](http://www.geeksforgeeks.org/data-structures/)
