@@ -197,33 +197,33 @@ Dynamic programming can be used in both top-down and bottom-up manner.
 
 ***
 # Reference
-1. tutorials point:
+- tutorials point:
 
-- [Data Structure and Algorithm](https://www.tutorialspoint.com/data_structures_algorithms/index.htm)
+  - [Data Structure and Algorithm](https://www.tutorialspoint.com/data_structures_algorithms/index.htm)
 
-- [Java - Collections Framework](https://www.tutorialspoint.com/java/java_collections.htm)
+  - [Java - Collections Framework](https://www.tutorialspoint.com/java/java_collections.htm)
 
-2. Udacity
+- Udacity
 
-- [Technical Interview](https://classroom.udacity.com/courses/ud513/lessons/7174469398/concepts/71212749920923#)
+  - [Technical Interview](https://classroom.udacity.com/courses/ud513/lessons/7174469398/concepts/71212749920923#)
 
-3. Princeton
+- Princeton
 
-- [Algorithms and Data Structures Cheatsheet](http://algs4.cs.princeton.edu/cheatsheet/)
+  - [Algorithms and Data Structures Cheatsheet](http://algs4.cs.princeton.edu/cheatsheet/)
 
-4. TSiege github
+- TSiege github
 
-- [Tech Interview Cheat Sheet](https://gist.github.com/TSiege/cbb0507082bb18ff7e4b)
+  - [Tech Interview Cheat Sheet](https://gist.github.com/TSiege/cbb0507082bb18ff7e4b)
 
-5. [Big O cheat sheet](http://bigocheatsheet.com/)
+- [Big O cheat sheet](http://bigocheatsheet.com/)
 
-6. Reddit
-- [cheat sheets](https://www.reddit.com/r/learnprogramming/comments/3gpvyx/algorithms_and_data_structures_cheat_sheets/)
+- Reddit
+  - [cheat sheets](https://www.reddit.com/r/learnprogramming/comments/3gpvyx/algorithms_and_data_structures_cheat_sheets/)
 
-7. Java collection tutorial
-- [Java List Collection Tutorial and Examples](http://www.codejava.net/java-core/collections/java-list-collection-tutorial-and-examples)
+- Java collection tutorial
+  - [Java List Collection Tutorial and Examples](http://www.codejava.net/java-core/collections/java-list-collection-tutorial-and-examples)
 
-- [Java Queue Collection Tutorial and Examples](http://www.codejava.net/java-core/collections/java-queue-collection-tutorial-and-examples)
+  - [Java Queue Collection Tutorial and Examples](http://www.codejava.net/java-core/collections/java-queue-collection-tutorial-and-examples)
 
-8. GeekforGeeks
-- [data structures](http://www.geeksforgeeks.org/data-structures/)
+- GeekforGeeks
+  - [data structures](http://www.geeksforgeeks.org/data-structures/)
