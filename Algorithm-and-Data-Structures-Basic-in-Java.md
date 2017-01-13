@@ -219,3 +219,8 @@ Dynamic programming can be used in both top-down and bottom-up manner.
 
 6. Reddit
 - [cheat sheets](https://www.reddit.com/r/learnprogramming/comments/3gpvyx/algorithms_and_data_structures_cheat_sheets/)
+
+7. Java collection tutorial
+- [Java List Collection Tutorial and Examples](http://www.codejava.net/java-core/collections/java-list-collection-tutorial-and-examples)
+
+- [Java Queue Collection Tutorial and Examples](http://www.codejava.net/java-core/collections/java-queue-collection-tutorial-and-examples)
